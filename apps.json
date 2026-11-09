@@ -13,10 +13,11 @@
       "Jeux sur la TV, une clé USB ou un serveur SMB (NAS, PC) : les jeux réseau sont copiés sur la TV puis gardés en cache, et restent jouables quand le serveur est éteint",
       "Connexion au serveur en IPv6 d'abord, IPv4 en secours",
       "Tout se pilote à la manette (croix directionnelle, A et B) ; jeu à deux avec une seconde manette, selon l'émulateur",
+      "Niveau de batterie de chaque manette connectée : DualShock 4 et DualSense (Android 12+), Xbox en Bluetooth avec l'autorisation facultative « Appareils à proximité »",
       "Interface en français et en anglais, selon la langue du système"
     ],
-    "download": "https://github.com/maythayus/retrosalon/releases/download/v0.2.1/RetroSalon-0.2.1.apk",
-    "downloadLabel": "Télécharger l'APK v0.2.1",
+    "download": "https://github.com/maythayus/retrosalon/releases/download/v0.2.2/RetroSalon-0.2.2.apk",
+    "downloadLabel": "Télécharger l'APK v0.2.2",
     "links": [
       {
         "label": "Guide des émulateurs Android TV",

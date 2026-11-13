@@ -9,7 +9,7 @@
     "summary": "Lanceur d'émulateurs pour Android TV et Google TV, pensé pour la manette Microsoft Xbox Nano : une seule bibliothèque pour 24 consoles, de la NES à la Switch, et chaque jeu s'ouvre dans le bon émulateur.",
     "features": [
       "24 consoles reconnues d'après le nom de leur dossier : Nintendo, Sega, Sony, NEC, SNK, Atari et arcade",
-      "Lancement direct dans l'émulateur installé (RetroArch, PPSSPP, Dolphin, DuckStation, Azahar, Eden…), au choix pour chaque console ; la plupart demandent une seule fois l'accès au dossier des jeux",
+      "Lancement direct dans le RetroArch intégré ou dans l'émulateur installé (PPSSPP, Dolphin, DuckStation, Azahar, Eden…), au choix pour chaque console ; la plupart demandent une seule fois l'accès au dossier des jeux",
       "Jeux sur la TV, une clé USB ou un serveur SMB (NAS, PC) : les jeux réseau sont copiés sur la TV puis gardés en cache, et restent jouables quand le serveur est éteint",
       "Copie réseau qui reprend où elle en était, jusqu'à 3 essais, quand le serveur ne répond plus (disque en veille, Wi-Fi faible)",
       "Connexion au serveur en IPv6 d'abord, IPv4 en secours",
@@ -22,11 +22,19 @@
     ],
     "links": [
       {
+        "label": "Sources et licences (v0.3.0)",
+        "url": "https://github.com/maythayus/retrosalon/releases/tag/v0.3.0"
+      },
+      {
+        "label": "APK v0.2.3 pour TV x86",
+        "url": "https://github.com/maythayus/retrosalon/releases/tag/v0.2.3"
+      },
+      {
         "label": "Guide des émulateurs Android TV",
         "url": "https://github.com/maythayus/emulateurs-android-tv"
       }
     ],
-    "note": "Les APK v0.3.0 contiennent RetroArch et 16 cœurs, mais aucun jeu ni BIOS : utilisez uniquement des jeux et des BIOS que vous possédez. Snes9x, Genesis Plus GX et FinalBurn Neo sont réservés à un usage non commercial : ces APK sont gratuits et ne doivent pas être vendus. Le code source de RetroArch et de chaque cœur GPL ou MPL est joint à la version sur GitHub. Android 8.0 minimum (Android 10 et un appareil puissant pour la 3DS et la Switch). Essayée sur une Freebox Player POP avec une manette Xbox Nano ; tous les cœurs n'ont pas été essayés.",
+    "note": "Les APK v0.3.0 contiennent RetroArch et 16 cœurs, mais aucun jeu ni BIOS : utilisez uniquement des jeux et des BIOS que vous possédez. Snes9x, Genesis Plus GX, FinalBurn Neo et les sons du menu de RetroArch sont réservés à un usage non commercial : ces APK sont gratuits, et ne doivent être ni vendus, ni proposés contre un don, ni diffusés sur une page avec de la publicité. Le code source de RetroArch et des cœurs est joint à la version v0.3.0 sur GitHub. Android 8.0 minimum (Android 10 et un appareil puissant pour la 3DS et la Switch). L'APK 32 bits a été essayé sur une Freebox Player POP avec une manette Xbox Nano ; l'APK 64 bits n'a pas encore été essayé sur une vraie TV, et tous les cœurs n'ont pas été essayés.",
     "downloads": [
       {
         "label": "APK v0.3.0 64 bits",

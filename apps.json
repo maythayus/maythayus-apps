@@ -11,27 +11,32 @@
       "24 consoles reconnues d'après le nom de leur dossier : Nintendo, Sega, Sony, NEC, SNK, Atari et arcade",
       "Lancement direct dans l'émulateur installé (RetroArch, PPSSPP, Dolphin, DuckStation, Azahar, Eden…), au choix pour chaque console ; la plupart demandent une seule fois l'accès au dossier des jeux",
       "Jeux sur la TV, une clé USB ou un serveur SMB (NAS, PC) : les jeux réseau sont copiés sur la TV puis gardés en cache, et restent jouables quand le serveur est éteint",
+      "Copie réseau qui reprend où elle en était, jusqu'à 3 essais, quand le serveur ne répond plus (disque en veille, Wi-Fi faible)",
       "Connexion au serveur en IPv6 d'abord, IPv4 en secours",
       "Tout se pilote à la manette (croix directionnelle, A et B) ; jeu à deux avec une seconde manette, selon l'émulateur",
       "Niveau de batterie de chaque manette connectée : DualShock 4 et DualSense (Android 12+), Xbox en Bluetooth avec l'autorisation facultative « Appareils à proximité »",
       "Écran « Votre TV » au premier lancement : Android 32 ou 64 bits, processeur ARM ou x86, et les émulateurs qui peuvent s'installer",
-      "Un seul APK pour toutes les TV : Android 32 ou 64 bits, ARM ou x86",
-      "Version à part avec RetroArch 1.22.2 et 16 cœurs intégrés (branche retrosalon/retroarch-integre) : les consoles de RetroArch se lancent sans rien installer, et le bouton A des manettes marche sur la Freebox Player POP ; deux APK, Android ARM 32 et 64 bits, à compiler soi-même",
+      "Deux APK depuis la v0.3.0 : Android ARM 32 bits (Freebox Player POP…) et 64 bits ; pour une TV x86, la v0.2.3, sans émulateur",
+      "RetroArch 1.22.2 et 16 cœurs intégrés depuis la v0.3.0 : les consoles de RetroArch se lancent sans rien installer, et le bouton A des manettes marche sur la Freebox Player POP",
       "Interface en français et en anglais, selon la langue du système"
     ],
-    "download": "https://github.com/maythayus/retrosalon/releases/download/v0.2.3/RetroSalon-0.2.3.apk",
-    "downloadLabel": "Télécharger l'APK v0.2.3",
     "links": [
       {
         "label": "Guide des émulateurs Android TV",
         "url": "https://github.com/maythayus/emulateurs-android-tv"
-      },
-      {
-        "label": "Version avec RetroArch intégré",
-        "url": "https://github.com/maythayus/retrosalon/tree/retrosalon/retroarch-integre"
       }
     ],
-    "note": "L'APK v0.2.3 ne contient aucun jeu, BIOS ni émulateur : utilisez uniquement des jeux que vous possédez. Android 8.0 minimum (Android 10 et un appareil puissant pour la 3DS et la Switch). Version 0.2 : essayée sur une Freebox Pop avec une manette Xbox Nano, pas encore avec un vrai serveur SMB ; seul le lancement dans PPSSPP a été vérifié, sur un émulateur Android. La version avec RetroArch intégré n'est pas publiée en APK : elle contient des émulateurs, dont Snes9x, Genesis Plus GX et FinalBurn Neo, réservés à un usage non commercial ; elle ne contient ni jeu ni BIOS."
+    "note": "Les APK v0.3.0 contiennent RetroArch et 16 cœurs, mais aucun jeu ni BIOS : utilisez uniquement des jeux et des BIOS que vous possédez. Snes9x, Genesis Plus GX et FinalBurn Neo sont réservés à un usage non commercial : ces APK sont gratuits et ne doivent pas être vendus. Le code source de RetroArch et de chaque cœur GPL ou MPL est joint à la version sur GitHub. Android 8.0 minimum (Android 10 et un appareil puissant pour la 3DS et la Switch). Essayée sur une Freebox Player POP avec une manette Xbox Nano ; tous les cœurs n'ont pas été essayés.",
+    "downloads": [
+      {
+        "label": "APK v0.3.0 64 bits",
+        "url": "https://github.com/maythayus/retrosalon/releases/download/v0.3.0/RetroSalon-0.3.0-64bit.apk"
+      },
+      {
+        "label": "APK v0.3.0 32 bits (Freebox Player POP…)",
+        "url": "https://github.com/maythayus/retrosalon/releases/download/v0.3.0/RetroSalon-0.3.0-32bit.apk"
+      }
+    ]
   },
   {
     "slug": "sattemps",

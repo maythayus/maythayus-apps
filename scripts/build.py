@@ -74,6 +74,8 @@ def app_page(app):
     buttons = []
     if app.get("download"):
         buttons.append(f'<a class="btn primary" href="{app["download"]}">{e(app["downloadLabel"])}</a>')
+    for d in app.get("downloads", []):
+        buttons.append(f'<a class="btn primary" href="{d["url"]}">{e(d["label"])}</a>')
     buttons.append(f'<a class="btn {"ghost" if buttons else "primary"}" href="{repo}/releases/latest">Dernière version</a>')
     buttons.append(f'<a class="btn ghost" href="{repo}">Code source</a>')
     for link in app.get("links", []):

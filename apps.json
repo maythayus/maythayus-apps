@@ -64,11 +64,11 @@
     "downloads": [
       {
         "label": "APK arm64 (la plupart des téléphones)",
-        "url": "https://github.com/maythayus/Android_Stems/releases/download/v2.0.0-alpha.5-stems/AndroidStems-2.0.0-alpha.5-generic-arm64-v8a-release.apk"
+        "url": "https://github.com/maythayus/Android_Stems/releases/download/v2.0.0-alpha.6-stems/AndroidStems-2.0.0-alpha.6-generic-arm64-v8a-release.apk"
       },
       {
         "label": "APK armeabi-v7a (anciens téléphones)",
-        "url": "https://github.com/maythayus/Android_Stems/releases/download/v2.0.0-alpha.5-stems/AndroidStems-2.0.0-alpha.5-generic-armeabi-v7a-release.apk"
+        "url": "https://github.com/maythayus/Android_Stems/releases/download/v2.0.0-alpha.6-stems/AndroidStems-2.0.0-alpha.6-generic-armeabi-v7a-release.apk"
       }
     ],
     "links": [

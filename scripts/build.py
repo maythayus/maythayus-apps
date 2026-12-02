@@ -114,7 +114,7 @@ def main():
 {cards}
 </div>
 </main>"""
-    description = "Applications open source de Maythayus : RetroSalon, SatTemps, SuperSOS, Intercom2SOS, GeoFlash, TrustLink et plus."
+    description = "Applications open source de Maythayus : RetroSalon, Android Stems, SatTemps, SuperSOS, Intercom2SOS, GeoFlash, TrustLink et plus."
     (PUBLIC / "index.html").write_text(page("Maythayus Apps - Applications open source", description, body, 0, ""), encoding="utf-8")
     not_found = """<main class="wrap"><section class="app-hero"><h1>Page introuvable</h1>
 <p class="lead">Cette page n'existe pas (ou plus).</p>

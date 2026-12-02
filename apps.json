@@ -47,6 +47,39 @@
     ]
   },
   {
+    "slug": "android-stems",
+    "name": "Android Stems",
+    "repo": "Android_Stems",
+    "tagline": "Télécharge un son, puis sépare la voix du beat.",
+    "category": "Audio",
+    "summary": "Téléchargeur audio/vidéo basé sur Seal et yt-dlp, avec un séparateur de pistes par IA : à partir de n'importe quel morceau, l'appli crée une piste Voix et une piste Instrumental, directement sur le téléphone.",
+    "features": [
+      "Séparation Voix / Instrumental par IA (modèle UVR-MDX-NET-Inst_HQ_3, ONNX Runtime) : karaoké, remix, samples",
+      "100 % sur le téléphone : rien n'est envoyé sur Internet ; le modèle (67 Mo) est téléchargé une seule fois au premier usage",
+      "Tous les fichiers : MP3, M4A, Opus, WebM, MP4, WAV…, depuis l'historique (bouton Séparer) ou n'importe quel fichier du téléphone",
+      "Téléchargement de l'audio seul par défaut, en meilleure qualité et sans réencodage",
+      "Pistes enregistrées en WAV dans Musique/Android Stems/<titre>/",
+      "Gratuit, sans pub, open source (GPL-3.0), comme Seal dont il reprend le téléchargement et l'interface"
+    ],
+    "downloads": [
+      {
+        "label": "APK arm64 (la plupart des téléphones)",
+        "url": "https://github.com/maythayus/Android_Stems/releases/download/v2.0.0-alpha.5-stems/AndroidStems-2.0.0-alpha.5-generic-arm64-v8a-release.apk"
+      },
+      {
+        "label": "APK armeabi-v7a (anciens téléphones)",
+        "url": "https://github.com/maythayus/Android_Stems/releases/download/v2.0.0-alpha.5-stems/AndroidStems-2.0.0-alpha.5-generic-armeabi-v7a-release.apk"
+      }
+    ],
+    "links": [
+      {
+        "label": "Seal, le projet d'origine",
+        "url": "https://github.com/JunkFood02/Seal"
+      }
+    ],
+    "note": "Version alpha. Téléchargez uniquement des contenus que vous avez le droit de télécharger."
+  },
+  {
     "slug": "sattemps",
     "name": "SatTemps",
     "repo": "SatTemps",
@@ -103,7 +136,7 @@
       "Fréquence cardiaque d'une bague / capteur BLE incluse dans le message"
     ],
     "image": "assets/intercom2sos.png",
-    "download": "https://raw.githubusercontent.com/maythayus/Intercom_Maythayus1/main/IntercoMaythayus.apk",
+    "download": "https://github.com/maythayus/Intercom_Maythayus1/releases/download/Intercom2SOS/Intercom.SOS+.apk",
     "downloadLabel": "Télécharger l'APK",
     "links": [
       {

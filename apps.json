@@ -56,7 +56,7 @@
     "features": [
       "Séparation Voix / Instrumental par IA (modèle UVR-MDX-NET-Inst_HQ_3, ONNX Runtime) : karaoké, remix, samples",
       "100 % sur le téléphone : rien n'est envoyé sur Internet ; le modèle (67 Mo) est téléchargé une seule fois au premier usage",
-      "Tous les fichiers : MP3, M4A, Opus, WebM, MP4, WAV…, depuis l'historique (bouton Séparer) ou n'importe quel fichier du téléphone",
+      "Tous les fichiers : MP3, M4A, Opus, WebM, MP4, WAV…, depuis l'historique (bouton Séparer), n'importe quel fichier du téléphone, ou via Partager / Ouvrir avec dans tes autres applis",
       "Téléchargement de l'audio seul par défaut, en meilleure qualité et sans réencodage",
       "Pistes enregistrées en WAV dans Musique/Android Stems/<titre>/",
       "Gratuit, sans pub, open source (GPL-3.0), comme Seal dont il reprend le téléchargement et l'interface"
@@ -64,11 +64,11 @@
     "downloads": [
       {
         "label": "APK arm64 (la plupart des téléphones)",
-        "url": "https://github.com/maythayus/Android_Stems/releases/download/v2.0.0-alpha.6-stems/AndroidStems-2.0.0-alpha.6-generic-arm64-v8a-release.apk"
+        "url": "https://github.com/maythayus/Android_Stems/releases/download/v2.0.0-alpha.7-stems/AndroidStems-2.0.0-alpha.7-generic-arm64-v8a-release.apk"
       },
       {
         "label": "APK armeabi-v7a (anciens téléphones)",
-        "url": "https://github.com/maythayus/Android_Stems/releases/download/v2.0.0-alpha.6-stems/AndroidStems-2.0.0-alpha.6-generic-armeabi-v7a-release.apk"
+        "url": "https://github.com/maythayus/Android_Stems/releases/download/v2.0.0-alpha.7-stems/AndroidStems-2.0.0-alpha.7-generic-armeabi-v7a-release.apk"
       }
     ],
     "links": [
